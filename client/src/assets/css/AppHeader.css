@@ -1,0 +1,109 @@
+header {
+    background-color: #004d95;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text-logo {
+    font-family: var(--title-font-family);
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px;
+    overflow: hidden;
+    width: 300px;
+    margin-left: 30px;
+}
+
+.search-bar {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    padding: 5px 10px;
+    color: black;
+}
+
+.button-search-button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.button-search-button:hover {
+    background-color: #0056b3;
+}
+
+.button-cart, .button-login{
+    font-weight: 500;
+    padding: 8px 16px;
+    font-size: 20px;
+    color: white;
+    background-color: #004d95; /* 顏色可以根據設計需求調整 */
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-left: 10px; /* 按鈕之間的間距 */
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.button-cart:hover, .button-login:hover {
+    background-color: #00274c; /* 懸停顏色 */
+}
+
+.cart-count {
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    z-index: 1;
+}
+
+.center-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-container {
+    display: flex;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column; /* 在小屏幕上將頁首佈局更改為垂直方向 */
+        align-items: flex-start;
+    }
+    .search-form {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .center-container {
+        margin: 10px 0;
+    }
+    .right-container {
+        justify-content: center;
+    }
+}

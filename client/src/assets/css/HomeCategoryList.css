@@ -1,0 +1,81 @@
+
+
+.home-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.home-list-li{
+    text-align: center;
+    cursor: pointer;
+}
+
+.home-list-div {
+    padding: 0.5em 0;
+    background: rgba(0, 0, 0, 0.5); /* last # is percent opacity */
+    color: white;
+    transform: translateY(-2.25em);
+    margin-bottom: -2em;
+}
+
+.suggested-reading-container {
+    width: 70em;
+    height: 15em;
+    height: auto; /* Adjust height based on content */
+    padding: 1rem;
+    background-color: transparent;
+    display: flex;
+    justify-content: center; /* Center items horizontally */
+    overflow: hidden;
+    align-items: center;
+}
+
+.arrow-button {
+    margin: 1em;
+    color: darkorange; /* Set the color of the icon */
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.category-image-items {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.category-image-items a {
+    text-align: center;
+    cursor: pointer;
+    flex: 0 1 auto;
+}
+
+.category-image-items img {
+    width: 150px; /* 设置所有图片的固定宽度 */
+    height: 200px; /* 设置所有图片的固定高度 */
+    object-fit: cover; /* 保持图片的比例并填充容器 */
+    border-radius: 4px; /* 可选，给图片圆角效果 */
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.category-image-items div {
+    padding: 0.4em 0;
+    border-radius: 0 0 4px 4px;
+    background: rgba(0, 0, 0, 0.5); /* last # is percent opacity */
+    color: white;
+    transform: translateY(-2.25em);
+    margin-bottom: -3em;
+}
+

@@ -1,0 +1,39 @@
+footer {
+    background-color: #004D95;
+    display: flex;
+    justify-content: space-between; /* 確保內容分布在兩側 */
+    align-items: center; /* 垂直居中對齊所有內容 */
+    padding: 1em; /* 添加內邊距 */
+}
+
+.links,
+.social-media-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+}
+
+.social-media-icons {
+    text-align: center;
+    gap: 0.25em;
+}
+
+.button {
+    border-radius: 20px;
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+}
+
+.button span{
+    font-family: 'Anton', sans-serif;
+}
+
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column; /* 在小屏幕上將頁首佈局更改為垂直方向 */
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,124 @@
+/* CartTable.css */
+.cart-table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.cart-table ul.cart2 {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cart-table ul.cart2 li.table-heading,
+.cart-table ul.cart2 li {
+    display: flex;
+    align-items: center;  /* 垂直居中 */
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.table-heading {
+    font-weight: bold;
+}
+
+.line-sep {
+    height: 1px;
+    margin: 10px 0;
+}
+
+.cart-book-image {
+    flex: 0 0 100px;
+}
+
+.cart-book-image img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+}
+
+.cart-book-title {
+    flex: 1;
+    padding: 0 15px;
+    font-size: 20px;
+    word-break: break-word;
+}
+
+.cart-book-price,
+.cart-book-quantity,
+.cart-book-subtotal {
+    padding: 0 15px;
+    white-space: nowrap;
+    font-size: 20px;
+}
+
+.cart-book-price,
+.cart-book-subtotal {
+    width: 150px
+}
+
+.icon-button {
+    background: none;        /* 移除背景 */
+    border: none;            /* 移除邊框 */
+    cursor: pointer;
+    padding: 5px;            /* 可根據需求調整內邊距 */
+    color: grey;             /* 改變圖標的顏色，如果需要 */
+}
+
+.icon-button:hover {
+    color: #007bff;          /* 添加懸停效果，如果需要 */
+}
+
+.inc-button, .dec-button {
+    display: inline-block;
+    font-size: 1.2rem;       /* 控制圖標大小 */
+}
+
+.quantity {
+    font-size: 1.2rem;
+    margin: 0 10px;          /* 調整數量與按鈕間的間距 */
+}
+
+@media (max-width: 768px) {
+    .cart-book-title {
+        font-size: 18px;
+    }
+
+    .cart-book-price,
+    .cart-book-quantity,
+    .cart-book-subtotal {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cart-table ul.cart2 li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-book-image {
+        margin: 0 auto;
+    }
+
+    .cart-book-title {
+        text-align: center;
+        width: 100%;
+    }
+
+    .cart-book-price,
+    .cart-book-quantity,
+    .cart-book-subtotal {
+        width: 100%;
+        text-align: center;
+        padding: 5px 0;
+    }
+}

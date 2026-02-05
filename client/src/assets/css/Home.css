@@ -1,0 +1,232 @@
+.home-page {
+    display: flex;
+    align-items:center;
+    align-items: center;
+    width: 100%;
+    max-width: 70em;
+    margin: 0 auto;
+}
+
+.welcome-text {
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.5);
+    width: 100%; /* 改为百分比 */
+    max-width: 70em; /* 设置最大宽度 */
+    height: 300px;
+    background-image: url('../images/site/cover.jpg');
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: 560px 300px;
+    margin-bottom: 1rem;
+    border-radius: 0 0 8px 8px;
+    position: relative;
+}
+
+.suggested-reading-container {
+    background-color: rgb(237, 239, 239);
+    margin-top: 1em;
+    width: 100%; /* 改为百分比 */
+    max-width: 70em;
+    height: auto; /* Adjust height based on content */
+    padding: 1rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center; /* Center items horizontally */
+    align-items: center;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+}
+
+.best-seller-img {
+    border-radius: 4px;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    position: absolute; /* 使用絕對定位 */
+    top: 30px; /* 距離父容器頂部 */
+    right: 200px;
+}
+
+.best-seller-title {
+    color: white;
+    font-weight: 700;
+    text-align: right;
+    position: absolute;
+    right: 10px;
+}
+
+.category-image-items {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1em;
+    justify-content: center;
+}
+
+.category-image-items a {
+    text-align: center;
+    cursor: pointer;
+    flex: 0 1 auto;
+}
+
+.category-image-items img {
+    width: 150px; /* 设置所有图片的固定宽度 */
+    height: 200px; /* 设置所有图片的固定高度 */
+    object-fit: cover; /* 保持图片的比例并填充容器 */
+    border-radius: 4px; /* 可选，给图片圆角效果 */
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.category-image-items div {
+    padding: 0.4em 0;
+    border-radius: 0 0 4px 4px;
+    background: rgba(0, 0, 0, 0.5); /* last # is percent opacity */
+    color: white;
+    transform: translateY(-2.25em);
+    margin-bottom: -3em;
+}
+
+.button-shop-now {
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 10px 20px;
+    background-color: #d31313;
+    color: white;
+    position: absolute; /* 使用絕對定位 */
+    bottom: 20px; /* 距離父容器頂部 */
+    left: 40px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.button-best-seller {
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 7px 10px;
+    background-color: rgb(0, 140, 255);
+    color: white;
+    position: absolute; /* 使用絕對定位 */
+    top: 20px; /* 距離父容器頂部 */
+    right: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight: 700;
+    display: block; /* 确保按钮是块级元素 */
+    width: fit-content; /* 根据内容调整宽度 */
+    text-decoration: none;
+    transition: all 0.3s ease;
+    height: fit-content;
+}
+
+.button-container {
+    display: flex; /* 使用 Flexbox */
+    flex-wrap: wrap; /* 允许换行 */
+    gap: 1rem; /* 設置按鈕之間的間距 */
+    width: 100%; /* 父容器寬度為視窗寬度 */
+}
+
+.button-shop-now:hover {
+    background-color: lightpink;
+}
+
+.button-best-seller:hover {
+    background-color: darkblue;
+}
+
+.suggested-reading {
+    margin-top: 1em;
+    color: darkblue;
+    background-color: rgb(221, 221, 221);
+    padding: 5px 10px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    width: fit-content;
+    border-radius: 6px;
+}
+
+.arrow-button {
+    margin: 1em;
+    color: darkorange; /* Set the color of the icon */
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.arrow-button:hover {
+    color: gray; /* Change icon color on hover */
+}
+
+.center-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+@media (max-width: 1024px) {
+    .welcome-text {
+        height: 250px;
+    }
+
+    .button-container {
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .welcome-text {
+        height: 200px;
+    }
+
+    .button-shop-now,
+    .button-best-seller {
+        font-size: 20px;
+        padding: 8px 16px;
+    }
+
+    .button-container {
+        justify-content: space-around; /* 在窄屏時按鈕均勻分佈 */
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-text {
+        height: 150px;
+    }
+
+    .category-image-items {
+        gap: 0.5em;
+    }
+
+    .category-image-items img {
+        width: 120px;
+        height: 160px;
+    }
+
+    .button-shop-now,
+    .button-best-seller {
+        font-size: 18px;
+        padding: 8px 16px;
+    }
+
+    .button-container {
+        flex-direction: column; /* 改為垂直排列 */
+        gap: 0.5rem; /* 減少間距 */
+    }
+}
+
+
